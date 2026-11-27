@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>atom|اتم</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, sans-serif;
+    background: #f5f7fc;
+    color: #102344;
+    line-height: 1.9;
+}
+
+header {
+    background: #061a38;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.hero {
+    background: linear-gradient(130deg, #061a38, #064da5);
+    color: white;
+    padding: 65px 7%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+}
+
+.project-image {
+    width: 100%;
+    height: 300px;
+    background: #e4e8f0;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #718096;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+section {
+    margin: 30px auto;
+    width: 92%;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 3px 15px #dce4f2;
+}
+
+h2 {
+    margin-bottom: 18px;
+    color: #0759bd;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature {
+    background: #f3f6fc;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: #e4e8f0;
+    border-radius: 10px;
+}
+
+footer {
+    background: #061a38;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media(max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>ATOM</h2>
+    <nav>
+        <a href="#home">خانه</a>
+
+        <a href="#features">ویژگی‌ها</a>
+
+        <a href="#contact">تماس</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div>
+        <h1>ATOM</h1>
+        <p>ATOM با کنترل از راه دور کار کردن با این ربات را بسیار لذت بخش تر می کند
+
+           حس خوبی را به کاربر منتقل می کند tesla cybertruck این ربات با طراحی برگرفته از ماشین 
+        </p>
+    </div>
+
+    <div class="project-image">
+        <img src="نمایشگاه فناوری نئونی با خودرو رباتیک ATOM.png" alt="نمایشگاه فناوری نئونی با خودرو رباتیک ATOM">
+    </div>
+</div>
+
+
+
+<section id="features">
+    <h2>ویژگی‌های اصلی</h2>
+    <div class="features">
+
+
+        <div class="feature">چپ و راست شدن با چرخاندن فرمان</div>
+
+        <div class="feature">گاز و ترمز لمسی روی فرمان</div>
+    </div>
+</section>
+
+<section id="link">
+<h2>لینک های مورد نیاز </h2>
+<a href="https://www.tesla.com/cybertruck">tesla cybertruck</a>
+<h1></h1>
+<a href="https://www.toyota.ca/en/vehicles/rav4/overview/">toyota rav4</a>
+</div>
+</section>
+
+<section id="contact">
+
+    <p>شماره تماس:09944233605</p>
+
+</section>
+
+<footer>
+ساخته شده بهراد دهکردی
+</footer>
+
+</body>
+</html>
